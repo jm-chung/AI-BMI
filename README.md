@@ -4,7 +4,7 @@
 This is an official source code for implementing AI-BMI.
 
 
-### Computational literature review approach
+### Proposed approach
 1) Data collection and pre-processing
 2) Construct a business method-technical functionality landscape
 3) Evaluate the technical feasibility and business distinctiveness of business method clusters
